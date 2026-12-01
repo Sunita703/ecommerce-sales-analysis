@@ -34,3 +34,26 @@ We plan to use the Online Retail dataset from the UCI Machine Learning Repositor
 
 ## Project Status
 Currently in progress.
+## Project Scope
+
+### Business Problem
+The online retail business wants to understand its historical sales performance and customer purchasing behaviour.
+
+### Project Goal
+Analyse historical transaction data using Python and Pandas to identify sales trends, product performance and customer purchasing patterns.
+
+### Data Collection
+Use the Online Retail dataset from the UCI Machine Learning Repository.
+
+### Analysis Plan
+- Calculate total sales revenue.
+- Identify the highest-revenue products.
+- Analyse monthly sales trends.
+- Compare revenue across countries.
+- Investigate customer purchasing behaviour.
+
+### Evaluation
+Check data quality, validate calculations and evaluate whether the findings answer the research questions.
+
+### Expected Output
+A cleaned dataset, exploratory data analysis, visualisations and a final Jupyter Notebook published on GitHub.
