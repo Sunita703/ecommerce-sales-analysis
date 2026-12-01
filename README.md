@@ -32,8 +32,6 @@ The aim is to understand sales performance, product popularity, customer purchas
 ## Dataset
 We plan to use the Online Retail dataset from the UCI Machine Learning Repository.
 
-## Project Status
-Currently in progress.
 ## Project Scope
 
 ### Business Problem
@@ -57,3 +55,6 @@ Check data quality, validate calculations and evaluate whether the findings answ
 
 ### Expected Output
 A cleaned dataset, exploratory data analysis, visualisations and a final Jupyter Notebook published on GitHub.
+## Data Analysis Problem
+
+How can an online retail business use historical transaction data to understand sales performance, identify its best-performing products and customers, and discover sales trends across different months and countries?
